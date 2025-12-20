@@ -107,7 +107,11 @@ body {
     /* color: inherit;
     font-family: inherit;
     font-size: medium;*/
-} 
+}
+
+.new-value {
+    
+}
 
 .toolbar-button:hover {
     background-color: var(--blue-2);

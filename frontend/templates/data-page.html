@@ -1,5 +1,8 @@
 <div class="toolbar">
-    <button class="new-value toolbar-button">
+    <button class="new-value toolbar-button" hx-get="/table/add-column" hx-target="#input-table" hx-swap="innerHTML" hx-trigger="click">
         <div class="new-value-icon"></div>
     </button>
+</div>
+
+<div id="input-table" hx-get="/table/generate" hx-swap="innerHTML" hx-trigger="load">
 </div>
